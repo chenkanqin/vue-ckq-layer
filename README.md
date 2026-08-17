@@ -1,3 +1,5 @@
+
+
 # vue-ckq-layer
 
 > 一个基于vue2.0的弹窗组件(PC)
@@ -101,7 +103,6 @@ eg:
 
 
 
-
 ### ckq-scroll
 
 监听该组件内部内容距离顶部的距离，window滚动
@@ -117,7 +118,7 @@ eg:
 ```
       <ckq-scroll v-on:scroll="scroll" :listen="true" :bottom="300">
         <div>内容</div>
-      </ckq-editDiv>
+      </ckq-scroll>
 ```
 scroll返回的值
 
